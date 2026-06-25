@@ -1,0 +1,10 @@
+{
+  "name": "Agentify Test Site",
+  "githubRepo": "maderealdesign/agentify-test-site",
+  "netlifyProjectName": "agentify-test-site",
+  "primaryUrl": "",
+  "status": "test",
+  "agent": {
+    "purpose": "Safe website-agent testing"
+  }
+}
