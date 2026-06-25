@@ -2,9 +2,10 @@
   "name": "Agentify Test Site",
   "githubRepo": "maderealdesign/agentify-test-site",
   "netlifyProjectName": "agentify-test-site",
-  "primaryUrl": "",
+  "primaryUrl": "https://agentify-test-site.netlify.app",
   "status": "test",
   "agent": {
     "purpose": "Safe website-agent testing"
-  }
+  },
+  "netlifySiteId": "32e13968-8d6f-40aa-ae2a-da59a66d8b82"
 }
